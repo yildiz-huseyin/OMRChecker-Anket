@@ -1,0 +1,39 @@
+{
+  "pageDimensions": [1840, 2400],
+  "bubbleDimensions": [36, 36],
+  "customLabels": {
+    "Cinsiyet": ["Kadin", "Erkek", "Belirtmek_Ist"],
+    "Yas": ["18_24", "25_34", "35_44", "45_54", "55_Plus"]
+  },
+  "fieldBlocks": {
+    "Cinsiyet_Blok": {
+      "fieldType": "QTYPE_MCQ4",
+      "origin": [150, 320],
+      "bubblesGap": 95,
+      "labelsGap": 55,
+      "fieldLabels": ["Cinsiyet"]
+    },
+    "Yas_Blok": {
+      "fieldType": "QTYPE_MCQ5",
+      "origin": [150, 420],
+      "bubblesGap": 95,
+      "labelsGap": 55,
+      "fieldLabels": ["Yas"]
+    },
+    "Anket_Sorulari_1_15": {
+      "fieldType": "QTYPE_MCQ5",
+      "origin": [150, 620],
+      "bubblesGap": 75,
+      "labelsGap": 65,
+      "fieldLabels": ["S1..15"]
+    }
+  },
+  "preProcessors": [
+    {
+      "name": "CropPage",
+      "options": {
+        "morphKernel": [10, 10]
+      }
+    }
+  ]
+}

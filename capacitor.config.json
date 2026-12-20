@@ -1,0 +1,11 @@
+{
+  "appId": "com.omrchecker.anket",
+  "appName": "Anket & Test Optik Okuyucu",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
